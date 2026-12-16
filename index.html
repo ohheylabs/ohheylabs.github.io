@@ -7,21 +7,15 @@
 <meta name="description" content="OhHey Labs is a small software studio in the UK, and the maker of OhHey, reminders for friends.">
 <link rel="canonical" href="https://ohheylabs.com/">
 <meta name="theme-color" content="#16110F">
-<link rel="preload" href="fonts/bricolage-grotesque-latin.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" href="fonts/nunito-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/hanken-grotesk-latin.woff2" as="font" type="font/woff2" crossorigin>
 <style>
-@font-face{font-family:'Bricolage Grotesque';font-weight:200 800;font-display:swap;src:url(fonts/bricolage-grotesque-latin.woff2) format('woff2')}
-@font-face{font-family:'Nunito Sans';font-weight:200 1000;font-display:swap;src:url(fonts/nunito-sans-latin.woff2) format('woff2')}
-@font-face{font-family:'JetBrains Mono';font-weight:100 800;font-display:swap;src:url(fonts/jetbrains-mono-latin.woff2) format('woff2')}
-@font-face{font-family:'Hanken Grotesk';font-weight:800;font-display:swap;src:url(fonts/hanken-grotesk-800-latin.woff2) format('woff2')}
+@font-face{font-family:'Hanken Grotesk';font-weight:400 800;font-display:swap;src:url(fonts/hanken-grotesk-latin.woff2) format('woff2')}
 
 :root{
   --page:#16110F; --card:#211915; --card-2:#2A1E19; --line:#3A2C26; --line-2:#4A3830;
   --ink:#F6EDE6; --ink-2:#D9C9BE; --soft:#BBA89C; --mute:#A8958A;
   --accent:#FF9A6E; --accent-hi:#FFC2A3; --fill:#FF8A5C; --on-fill:#1A0F0B;
-  --display:'Bricolage Grotesque', system-ui, sans-serif;
-  --sans:'Nunito Sans', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
-  --mono:'JetBrains Mono', ui-monospace, Menlo, monospace;
+  --sans:'Hanken Grotesk', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
 }
 *{box-sizing:border-box}
 html{-webkit-text-size-adjust:100%}
@@ -32,46 +26,46 @@ body{
 a{color:var(--accent)} a:hover{color:var(--accent-hi)}
 a:focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius:6px}
 .wrap{max-width:1000px;margin:0 auto;padding:36px 24px 44px;display:flex;flex-direction:column;gap:112px}
-.label{font-family:var(--mono);font-size:14px;color:var(--accent);margin:0}
+.label{font-size:13px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--accent);margin:0}
 
 header{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:16px}
-.wordmark{font-family:var(--display);font-weight:800;font-size:22px;letter-spacing:-.02em;color:var(--ink);text-decoration:none}
+.wordmark{font-weight:800;font-size:22px;letter-spacing:-.03em;color:var(--ink);text-decoration:none}
 .pill{color:var(--ink);text-decoration:none;font-weight:600;font-size:15px;padding:11px 20px;border:1px solid var(--line-2);border-radius:999px}
 .pill:hover{color:var(--ink);border-color:var(--accent)}
 
 .hero{display:flex;flex-direction:column;gap:24px;align-items:flex-start}
-h1{margin:0;font-family:var(--display);font-weight:800;font-size:clamp(40px,6.5vw,76px);line-height:1.02;letter-spacing:-.03em;max-width:880px;text-wrap:balance}
+h1{margin:0;font-weight:800;font-size:clamp(40px,6.5vw,76px);line-height:1.03;letter-spacing:-.035em;max-width:880px;text-wrap:balance}
 .lede{margin:0;font-size:20px;color:var(--soft);max-width:600px}
 
 .experiments{display:flex;flex-direction:column;gap:20px}
 .feature{display:flex;flex-wrap:wrap;background:var(--card);border:1px solid var(--line);border-radius:28px;overflow:hidden}
 .feature-body{flex:1 1 380px;padding:40px;display:flex;flex-direction:column;gap:18px;align-items:flex-start}
 .meta{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
-.code{font-family:var(--mono);font-size:13px;color:var(--mute)}
-.status{font-family:var(--mono);font-size:12px;font-weight:600;background:#3A2119;color:#FFB494;padding:4px 10px;border-radius:999px}
+.code{font-size:13px;font-weight:600;letter-spacing:.06em;color:var(--mute)}
+.status{font-size:12px;font-weight:600;background:#3A2119;color:#FFB494;padding:4px 10px;border-radius:999px}
 .app{display:flex;align-items:center;gap:14px;margin:0}
-.app-name{font-family:'Hanken Grotesk',var(--sans);font-weight:800;font-size:44px;letter-spacing:-.04em;line-height:1;color:var(--ink)}
+.app-name{font-weight:800;font-size:44px;letter-spacing:-.04em;line-height:1;color:var(--ink)}
 .feature-body p{margin:0;color:var(--ink-2);max-width:440px}
 .button{background:var(--fill);color:var(--on-fill);text-decoration:none;font-weight:700;padding:12px 22px;border-radius:999px}
 .button:hover{background:var(--accent-hi);color:var(--on-fill)}
 .feature-art{flex:1 1 300px;min-height:320px;background:var(--card-2);display:flex;align-items:center;justify-content:center;padding:40px}
 .phone{width:240px;background:#FFFAF8;color:#23113A;border-radius:24px;padding:18px;display:flex;flex-direction:column;gap:10px;box-shadow:0 24px 48px rgba(0,0,0,.45)}
-.phone-title{font-family:'Hanken Grotesk',var(--sans);font-weight:800;font-size:18px;letter-spacing:-.02em}
+.phone-title{font-weight:800;font-size:18px;letter-spacing:-.02em}
 .row{display:flex;align-items:center;gap:10px;background:#FBF3F2;border-radius:14px;padding:10px;font-size:14px;font-weight:600}
 .dot{width:30px;height:30px;border-radius:50%;flex:none}
 .bench{border:1px dashed var(--line-2);border-radius:28px;padding:22px 28px;display:flex;flex-wrap:wrap;align-items:baseline;gap:8px 16px}
-.bench h3{margin:0;font-family:var(--display);font-weight:600;font-size:20px;color:var(--ink-2)}
+.bench h3{margin:0;font-weight:700;font-size:20px;color:var(--ink-2)}
 .bench p{margin:0;color:var(--mute);font-size:16px}
 
 .rules{list-style:none;margin:0;padding:40px 0 0;border-top:1px solid var(--line);display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:32px}
 .rules li{display:flex;flex-direction:column;gap:6px;font-weight:700}
-.rules .label{font-size:13px}
+.rules .label{font-size:12px}
 
 .contact{display:flex;flex-direction:column;gap:12px;align-items:flex-start}
-h2{margin:0;font-family:var(--display);font-weight:800;font-size:36px;letter-spacing:-.02em}
+h2{margin:0;font-weight:800;font-size:36px;letter-spacing:-.03em}
 .contact a{font-size:22px}
 
-footer{border-top:1px solid var(--line);padding-top:24px;font-family:var(--mono);font-size:12px;line-height:1.7;color:var(--mute)}
+footer{border-top:1px solid var(--line);padding-top:24px;font-size:13px;line-height:1.7;color:var(--mute)}
 footer p{margin:0;max-width:760px}
 
 .visually-hidden{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
@@ -95,14 +89,13 @@ footer p{margin:0;max-width:760px}
 
 <main style="display:contents">
 
-<section class="hero" aria-labelledby="what">
-  <p class="label" id="what">// what we do</p>
+<section class="hero">
   <h1>We try small ideas about friendship and everyday life, and ship the ones that work.</h1>
   <p class="lede">A small studio in the UK. Every app we make keeps your data on your phone.</p>
 </section>
 
 <section class="experiments" aria-labelledby="exp">
-  <h2 class="label" id="exp">// experiments</h2>
+  <h2 class="label" id="exp">Experiments</h2>
 
   <article class="feature">
     <div class="feature-body">
@@ -140,10 +133,10 @@ footer p{margin:0;max-width:760px}
 <section aria-labelledby="rules-h">
   <h2 class="visually-hidden" id="rules-h">How we build</h2>
   <ol class="rules">
-    <li><span class="label">rule 01</span>Your data stays on your phone</li>
-    <li><span class="label">rule 02</span>No ads, ever</li>
-    <li><span class="label">rule 03</span>Nothing built to hook you</li>
-    <li><span class="label">rule 04</span>Tested properly before it ships</li>
+    <li><span class="label">Rule 01</span>Your data stays on your phone</li>
+    <li><span class="label">Rule 02</span>No ads, ever</li>
+    <li><span class="label">Rule 03</span>Nothing built to hook you</li>
+    <li><span class="label">Rule 04</span>Tested properly before it ships</li>
   </ol>
 </section>
 
